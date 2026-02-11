@@ -21,4 +21,4 @@ for query in queries:
         if s == query:
             count += 1
     print(count)
-)
+
